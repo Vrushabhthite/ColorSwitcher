@@ -1,0 +1,119 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: arial, sans-serif;
+        }
+        html,body{
+            width: 100%;
+            height:100%;
+        }
+        .container {
+            background-color: red;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            font-size: 1.1rem;
+        }
+        
+        .heading {
+            background-color: white;
+            padding: 10px;
+            padding-left: 20px;
+            padding-right: 20px;
+            border-radius: 10px;
+            box-shadow: 5px 5px 5px blueviolet, -2px -2px 5px blueviolet
+        }
+        
+        .inputbtns {
+            padding: 20px;
+       
+         
+        }
+        
+        .randomBtn{
+            padding: 10px;
+                margin: 0 15px;
+           font-size: 1.2rem;
+            font-weight: 600;
+            border-radius: 10px;
+         
+            cursor: pointer;
+            box-shadow: 4px 4px 4px blue, -2px -2px 2px green;
+        }
+        
+         
+        .applyBtn{
+            padding: 10px;
+                margin: 0 15px;
+           font-size: 1.2rem;
+            font-weight: 600;
+            border-radius: 10px;
+         
+            cursor: pointer;
+            box-shadow: 4px 4px 4px blue, -2px -2px 2px green;
+        }
+        #colorInput {
+            padding: 10px;
+            font-size: 1.2rem;
+            border-radius: 8px;
+            border: 1px solid black;
+            box-shadow: 4px 4px 4px blue, -2px -2px 2px green;
+ 
+ 
+           
+            
+        }
+        
+        .currentColor {
+            font-size: 1.2rem;
+            color: white;
+            background-color: white;
+            color: black;
+            padding: 10px;
+            border-radius: 9px;
+            box-shadow: 4px 4px 4px yellowgreen, -2px -2px 2px yellow;
+            font-weight: 600;
+        }
+
+@media(max-width:652px)
+{
+    .container{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+     .heading{
+        padding: 9px;
+        font-size: 25px;
+        border-radius: 8px;
+
+     }
+      .randomBtn{
+         font-size:15px;
+          padding: 7px;
+         border-radius: 8px;
+         margin-bottom: 1rem;
+      }
+      .applyBtn{
+        font-size: 15px;
+         padding: 7px;
+         border-radius: 8px;
+          margin-top: 1rem;
+      }
+        .currentColor{
+            font-size:1rem;
+              padding: 7px;
+                 border-radius: 6px;
+                      border: 1px solid black;
+
+            }
+
+    #colorInput{
+        padding: 7px;
+        border-radius: 4px;
+        font-size: 20px;
+    }
+}
